@@ -1,7 +1,7 @@
 {
   "name": "dsh-research-first",
-  "version": "1.0.0",
-  "description": "A DeepSeek Harness plugin that classifies new user tasks and blocks action tools until web_search has run when research is needed.",
+  "version": "1.1.0",
+  "description": "A DeepSeek Harness plugin that gates action tools until web research is retrieved with fetched sources, then checks the final answer's citations and grounding.",
   "license": "MIT",
   "author": "是东姐Senya (https://github.com/jhdjdbdjzbjdns)",
   "homepage": "https://github.com/jhdjdbdjzbjdns/dsh-research-first#readme",
