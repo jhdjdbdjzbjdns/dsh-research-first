@@ -569,6 +569,8 @@ test('the judge receives fetched evidence and the final answer', async () => {
   await turnStopping(harness, agent)
   const judgeCall = verifyCalls(harness)[0]
   assert.ok(judgeCall)
+  assert.match(judgeCall.system, /Format requirements never make an answer grounded/)
+  assert.match(judgeCall.system, /only reports completion or a status/)
   const input = judgeCall.messages[0].content[0].text
   assert.match(input, /Fetched pages:/)
   assert.match(input, /Fetched page content/)

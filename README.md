@@ -28,16 +28,16 @@ This bundle only mounts the gate plugin. It does not change any Agent preset or 
 
 ## Install
 
-### Release package (V1.1.0, recommended)
+### Release package (V1.1.1, recommended)
 
-Download **[dsh-research-first-1.1.0.tgz](https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.1.0/dsh-research-first-1.1.0.tgz)** and install it in one of these ways:
+Download **[dsh-research-first-1.1.1.tgz](https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.1.1/dsh-research-first-1.1.1.tgz)** and install it in one of these ways:
 
 ```sh
 # CLI: install directly from the release asset URL
-dsh plugin --profile <profile> add https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.1.0/dsh-research-first-1.1.0.tgz
+dsh plugin --profile <profile> add https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.1.1/dsh-research-first-1.1.1.tgz
 
 # CLI: or install the downloaded file
-dsh plugin --profile <profile> add ./dsh-research-first-1.1.0.tgz
+dsh plugin --profile <profile> add ./dsh-research-first-1.1.1.tgz
 ```
 
 In **DSH Desktop**, open **Plugins → Add plugin** and paste the release asset URL (or choose the downloaded `.tgz`).

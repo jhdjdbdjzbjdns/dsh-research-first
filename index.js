@@ -64,9 +64,11 @@ Return grounded=true only when both are true:
 - the answer's material claims do not contradict the evidence.
 
 Return grounded=false when:
-- the answer only appends links or mentions "research" without reflecting information from the evidence;
+- the answer only reports completion or a status, only mentions that research was done, or appends links without stating any concrete information taken from the evidence;
 - a material claim central to the task contradicts the evidence; or
 - the answer presents invented specifics (versions, prices, APIs, benchmark numbers) as research findings without support in the evidence.
+
+The task may ask for a terse answer, forbid explanations or links, require a fixed JSON schema, or demand only a completion marker. Format requirements never make an answer grounded: judge what the answer actually says against the evidence. An answer that obeys the requested format but contains no concrete fact, choice, example, or caveat from the evidence must still return grounded=false, even when it cites a real URL.
 
 Do not fail merely because the answer contains normal task reasoning or common knowledge not covered by the evidence, unless the answer claims the research supports it or it contradicts the evidence.
 
