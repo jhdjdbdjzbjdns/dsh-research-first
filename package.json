@@ -1,0 +1,51 @@
+{
+  "name": "dsh-research-first",
+  "version": "0.1.0",
+  "description": "A DeepSeek Harness plugin that classifies new user tasks and blocks action tools until web_search has run when research is needed.",
+  "license": "MIT",
+  "author": "是东姐Senya (https://github.com/jhdjdbdjzbjdns)",
+  "homepage": "https://github.com/jhdjdbdjzbjdns/dsh-research-first#readme",
+  "bugs": {
+    "url": "https://github.com/jhdjdbdjzbjdns/dsh-research-first/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jhdjdbdjzbjdns/dsh-research-first.git"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "icon": "./icon.svg",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "research",
+    "agent"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2",
+    "node": ">=20.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

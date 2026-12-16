@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "先调研门禁",
+    "description": "自动判断每个新用户任务是否需要调研；需要时先用 web_search，之后才能调用 write、edit、pwsh、plugin_manager、browser_call、subagent、workflow 等动手工具。每个新用户任务会增加一次分类模型调用。"
+  }
+}

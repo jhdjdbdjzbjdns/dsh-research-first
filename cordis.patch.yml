@@ -1,0 +1,5 @@
+- insert:
+    - id: research-first-gate
+      name: 'dsh-research-first'
+      config:
+        enabled: true

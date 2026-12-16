@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Research-first gate",
+    "description": "Classifies each new user task and, when research is needed, blocks action tools such as write, edit, pwsh, plugin_manager, browser_call, subagent and workflow until web_search has run. Adds one extra model call per new user task."
+  }
+}
