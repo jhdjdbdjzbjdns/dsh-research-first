@@ -16,7 +16,23 @@
 
 ## 安装
 
-从 GitHub 安装：
+### 发布包（推荐）
+
+下载 **[dsh-research-first-1.0.0.tgz](https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.0.0/dsh-research-first-1.0.0.tgz)**，然后用下面任一方式安装：
+
+```sh
+# 命令行：直接从发布包的 URL 安装
+dsh plugin --profile <profile> add https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.0.0/dsh-research-first-1.0.0.tgz
+
+# 命令行：或者安装已下载的文件
+dsh plugin --profile <profile> add ./dsh-research-first-1.0.0.tgz
+```
+
+在 **DSH Desktop** 中打开 **Plugins → Add plugin**，粘贴发布包 URL（或选择下载好的 `.tgz`）。
+
+这个发布包是自包含的 npm tarball，带 bundle manifest 和全部运行文件，不需要构建，也没有依赖。
+
+### 从源码安装
 
 ```sh
 dsh plugin --profile <profile> add github:jhdjdbdjzbjdns/dsh-research-first
