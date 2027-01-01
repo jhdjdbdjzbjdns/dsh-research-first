@@ -21,23 +21,23 @@
 
 ## 环境要求
 
-- DSH `0.3.0-rc.2` 或兼容的 `0.3.x` 版本
+- DSH `0.4.0-rc.2` 或兼容的 `0.4.x` 版本（`engines.dsh` 允许 `^0.4.0-rc.2`）。DSH `0.3.x` 请使用 V1.1.1。
 - Node.js 20.3 及以上
 - Agent 需要提供 `web_search` 工具；默认的抓取门禁还需要 `web_fetch`
 - 没有 `web_search` 的 Agent 不会被门禁拦截；没有 `web_fetch` 的 Agent 会跳过抓取要求
 
 ## 安装
 
-### 发布包（V1.1.1，推荐）
+### 发布包（V1.2.0，推荐）
 
-下载 **[dsh-research-first-1.1.1.tgz](https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.1.1/dsh-research-first-1.1.1.tgz)**，然后用下面任一方式安装：
+下载 **[dsh-research-first-1.2.0.tgz](https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.2.0/dsh-research-first-1.2.0.tgz)**，然后用下面任一方式安装：
 
 ```sh
 # 命令行：直接从发布包的 URL 安装
-dsh plugin --profile <profile> add https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.1.1/dsh-research-first-1.1.1.tgz
+dsh plugin --profile <profile> add https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.2.0/dsh-research-first-1.2.0.tgz
 
 # 命令行：或者安装已下载的文件
-dsh plugin --profile <profile> add ./dsh-research-first-1.1.1.tgz
+dsh plugin --profile <profile> add ./dsh-research-first-1.2.0.tgz
 ```
 
 在 **DSH Desktop** 中打开 **Plugins → Add plugin**，粘贴发布包 URL（或选择下载好的 `.tgz`）。

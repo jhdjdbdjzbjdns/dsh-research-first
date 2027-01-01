@@ -21,23 +21,23 @@ This bundle only mounts the gate plugin. It does not change any Agent preset or 
 
 ## Requirements
 
-- DSH `0.3.0-rc.2` or a compatible `0.3.x` release (`engines.dsh` allows `^0.3.0-rc.2`)
+- DSH `0.4.0-rc.2` or a compatible `0.4.x` release (`engines.dsh` allows `^0.4.0-rc.2`). For DSH `0.3.x`, use V1.1.1.
 - Node.js 20.3 or newer (for `AbortSignal.any` / `AbortSignal.timeout`)
 - DSH's `web_search` tool offered to the agent; the default fetch gate also needs `web_fetch`
 - Agents without `web_search` are never gated; agents without `web_fetch` skip the fetch requirement for that task
 
 ## Install
 
-### Release package (V1.1.1, recommended)
+### Release package (V1.2.0, recommended)
 
-Download **[dsh-research-first-1.1.1.tgz](https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.1.1/dsh-research-first-1.1.1.tgz)** and install it in one of these ways:
+Download **[dsh-research-first-1.2.0.tgz](https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.2.0/dsh-research-first-1.2.0.tgz)** and install it in one of these ways:
 
 ```sh
 # CLI: install directly from the release asset URL
-dsh plugin --profile <profile> add https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.1.1/dsh-research-first-1.1.1.tgz
+dsh plugin --profile <profile> add https://github.com/jhdjdbdjzbjdns/dsh-research-first/releases/download/V1.2.0/dsh-research-first-1.2.0.tgz
 
 # CLI: or install the downloaded file
-dsh plugin --profile <profile> add ./dsh-research-first-1.1.1.tgz
+dsh plugin --profile <profile> add ./dsh-research-first-1.2.0.tgz
 ```
 
 In **DSH Desktop**, open **Plugins → Add plugin** and paste the release asset URL (or choose the downloaded `.tgz`).
